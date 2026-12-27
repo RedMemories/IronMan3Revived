@@ -33,7 +33,7 @@ Extras that weren't in the original:
 
 - **SAVES** in the main menu exports your progress to a file and imports it on another phone
 - **MODE** in the main menu switches to Free Play: the same areas, with no enemies and no bosses. It shows up once you finish the tutorial
-- the mask button during a flight changes your suit on the fly, choosing from the ones you have built
+- the mask button during a flight changes your suit on the fly, choosing from the ones you have built. The new suit flies in next to you, its plates lock onto your body piece by piece, and the old suit flies off. The plates are an original animation that was sitting unused in the game files. If you prefer an instant change, turn it off with **ANIMATION** at the top of the suit list
 
 When I publish a new version, a small notice appears on the main menu, and tapping it opens the release page. That check is the only thing the app does online, and only once a day.
 
