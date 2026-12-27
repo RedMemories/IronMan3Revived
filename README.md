@@ -6,7 +6,7 @@
 
 ## What I did
 
-I didn't remake the game and I didn't touch the gameplay. The runs, the suits, the bosses and the missions are exactly the ones from 2013.
+I didn't remake the game. The runs, the suits, the bosses and the missions are exactly the ones from 2013. The few extras I added are optional, and you'll find them below.
 
 As with The Amazing Spider-Man 2 and The Dark Knight Rises, I recompiled the whole engine to 64-bit code ahead of time: 37,125 of its 37,130 functions, rebuilt for today's phones. While you play, every call in the engine runs in the recompiled code, so the game runs as a modern app.
 
@@ -29,6 +29,12 @@ The real-money store still opens, but every ISO-8 pack is free: tap it and the c
 
 [![Store](screenshots/store.png)](screenshots/store.png)
 
+Extras that weren't in the original:
+
+- **SAVES** in the main menu exports your progress to a file and imports it on another phone
+- **MODE** in the main menu switches to Free Play: the same areas, with no enemies and no bosses. It shows up once you finish the tutorial
+- the mask button during a flight changes your suit on the fly, choosing from the ones you have built
+
 When I publish a new version, a small notice appears on the main menu, and tapping it opens the release page. That check is the only thing the app does online, and only once a day.
 
 The game is controlled by tilting the phone and tapping the screen, like the original. There's no controller support.
@@ -44,7 +50,7 @@ No PC, no extra downloads, no account.
 ## Requirements
 
 - 64-bit Android phone with Android 10 or newer
-- about 3 GB of free space
+- about 4 GB of free space during the install
 
 I play it on a Galaxy S26 Ultra with Android 17. I haven't tried it on phones without a Snapdragon chip yet (MediaTek Dimensity, Exynos, Google Tensor): there the anti-aliasing is turned off to be safe. If you play on one of them, let me know how it runs.
 
