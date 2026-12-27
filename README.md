@@ -41,16 +41,20 @@ The game is controlled by tilting the phone and tapping the screen, like the ori
 
 ## Install
 
-1. Download the APK from **Releases**
+1. Download `IronMan3Revived.apk` (about 1.2 GB) from **Releases**
 2. Install it
 3. Open it. The first launch takes a few seconds to unpack the game, after that it starts right away
 
 No PC, no extra downloads, no account.
 
+### Updates
+
+When a new version comes out you don't need the big download again: install `IronMan3Revived-update.apk` (about 50 MB) over the game. Your progress is kept. Don't uninstall the old version first: the small APK uses the game files already on your phone.
+
 ## Requirements
 
 - 64-bit Android phone with Android 10 or newer
-- about 4 GB of free space during the install
+- about 4 GB of free space for the first install
 
 I play it on a Galaxy S26 Ultra with Android 17. I haven't tried it on phones without a Snapdragon chip yet (MediaTek Dimensity, Exynos, Google Tensor): there the anti-aliasing is turned off to be safe. If you play on one of them, let me know how it runs.
 
